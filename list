@@ -1,0 +1,3 @@
+# nome,tamanho,zona,sku_disco_dados,tamanho_disco_dados_gb,quantidade_discos_dados
+vm-name-01,Standard_D2s_v5,1,StandardSSD_LRS,32,0
+vm-name-02,Standard_D2s_v5,1,StandardSSD_LRS,256,1
